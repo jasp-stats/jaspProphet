@@ -327,3 +327,13 @@ msgstr "Verzadigd minimum"
 msgctxt "Prophet|"
 msgid "Cross validation (simulated historical forecasts)"
 msgstr "Kruisvalidatie (gesimuleerde historische prognoses)"
+
+msgctxt "DataLibrary|"
+msgid "JASP Webpage Visits"
+msgstr ""
+
+msgctxt "DataLibrary|"
+msgid ""
+"Number of visits to the JASP website from January to October 2020.<br><br> "
+"<i>Data set collected by the JASP team.</i>"
+msgstr ""
