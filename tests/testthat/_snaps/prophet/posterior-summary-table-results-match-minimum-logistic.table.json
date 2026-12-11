@@ -1,0 +1,94 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Taylor, S. J. & Letham, B. (2018). Forecasting at scale. *The American Statistician, 72*(1), 37-45."
+  ],
+  "data": [
+    {
+      "bulkEss": 20,
+      "lowerCri": -7.296544348858407,
+      "mean": -7.181864457153899,
+      "par": "Growth rate (k)",
+      "rhat": 1,
+      "sd": 0.08437523277063194,
+      "tailEss": 20,
+      "upperCri": -7.065281948919963
+    },
+    {
+      "bulkEss": 20,
+      "lowerCri": -0.14822766416806465,
+      "mean": -0.009372521213711137,
+      "par": "Offset (m)",
+      "rhat": 1,
+      "sd": 0.0963163677055288,
+      "tailEss": 20,
+      "upperCri": 0.11129400950920368
+    },
+    {
+      "bulkEss": 20,
+      "lowerCri": 0.3977709755929524,
+      "mean": 0.46288246364735963,
+      "par": "Residual variance (sigma)",
+      "rhat": 1,
+      "sd": 0.08303589307955954,
+      "tailEss": 20,
+      "upperCri": 0.5989051460421013
+    }
+  ],
+  "footnotes": [],
+  "name": "prophetMainContainer_prophetTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "par",
+        "title": "Parameter",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sd",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCri",
+        "overTitle": "95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCri",
+        "overTitle": "95% CI",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "rhat",
+        "title": "R-hat",
+        "type": "number"
+      },
+      {
+        "name": "bulkEss",
+        "title": "ESS (bulk)",
+        "type": "integer"
+      },
+      {
+        "name": "tailEss",
+        "title": "ESS (tail)",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Posterior Summary Table"
+}

@@ -1,0 +1,106 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Taylor, S. J. & Letham, B. (2018). Forecasting at scale. *The American Statistician, 72*(1), 37-45."
+  ],
+  "data": [
+    {
+      "ds": "2018-01-10",
+      "lowerCri": 0.012705109392363207,
+      "mean": 0.0831327133770749,
+      "sd": 0.049111467175343565,
+      "upperCri": 0.15608880912123727
+    },
+    {
+      "ds": "2018-01-20",
+      "lowerCri": -0.07507492063011013,
+      "mean": -0.00204329702447152,
+      "sd": 0.04918549812476544,
+      "upperCri": 0.04680428025049212
+    },
+    {
+      "ds": "2018-01-30",
+      "lowerCri": -0.04823705634176813,
+      "mean": 0.004915877512943118,
+      "sd": 0.03293361540742128,
+      "upperCri": 0.06528778923630539
+    },
+    {
+      "ds": "2018-02-09",
+      "lowerCri": -0.11202088909893675,
+      "mean": 0.02168499939780588,
+      "sd": 0.07431064042394915,
+      "upperCri": 0.10318199900402072
+    },
+    {
+      "ds": "2018-02-19",
+      "lowerCri": -0.2002334073259043,
+      "mean": 0.028073484394042576,
+      "sd": 0.15602365192932524,
+      "upperCri": 0.23876623428782728
+    },
+    {
+      "ds": "2018-03-01",
+      "lowerCri": -0.06746118362060233,
+      "mean": 0.021659262375255617,
+      "sd": 0.0709709595673812,
+      "upperCri": 0.13201513570600726
+    },
+    {
+      "ds": "2018-03-11",
+      "lowerCri": -0.062838974953029,
+      "mean": 0.012975105427231228,
+      "sd": 0.042427372351405056,
+      "upperCri": 0.07737856227464776
+    },
+    {
+      "ds": "2018-03-21",
+      "lowerCri": -0.038099168848271435,
+      "mean": -0.006709656748549864,
+      "sd": 0.02070386126831193,
+      "upperCri": 0.01985447445644769
+    }
+  ],
+  "footnotes": [],
+  "name": "prophetMainContainer_prophetChangePointTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "ds",
+        "title": "Changepoint",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "overTitle": "Change in growth rate (δ)",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sd",
+        "overTitle": "Change in growth rate (δ)",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCri",
+        "overTitle": "95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCri",
+        "overTitle": "95% CI",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Changepoint Posterior Summary Table"
+}
