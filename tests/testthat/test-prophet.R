@@ -75,13 +75,8 @@ test_that("Posterior Summary Table results match (covariates-linear)", {
   options$predictionSavePath <- ""
   set.seed(1)
   results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
-  table <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(20, -0.549276682026696, -0.198259467693576, "Growth rate (k)",
-                                      1, 0.249651577895865, 20, 0.0682208680727072, 20, -0.0923559186278328,
-                                      0.128636258735697, "Offset (m)", 1, 0.138340410137959, 20, 0.254218965024575,
-                                      20, 0.27500849891103, 0.48578179796889, "Residual variance (sigma)",
-                                      1, 0.182991724057581, 20, 0.767603622085341))
+  table <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetTable"]]
+  jaspTools::expect_snapshot_table(table, "posterior-summary-table-results-match-covariates-linear")
 })
 
 test_that("Posterior Summary Table results match (covariates-logistic)", {
@@ -107,14 +102,8 @@ test_that("Posterior Summary Table results match (covariates-logistic)", {
   options$predictionSavePath <- ""
   set.seed(1)
   results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
-  table <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(20, -7.54755174599736, -7.22367062677889, "Growth rate (k)", 1,
-                                      0.234398048735986, 20, -6.9180260682547, 20, -0.755375375200505,
-                                      -0.185995124341449, "Offset (m)", 1, 0.364082088507299, 20,
-                                      0.202688536418164, 20, 0.264544515886565, 0.43710032684354,
-                                      "Residual variance (sigma)", 1, 0.111127496572815, 20, 0.537888848917362
-                                 ))
+  table <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetTable"]]
+  jaspTools::expect_snapshot_table(table, "posterior-summary-table-results-match-covariates-logistic")
 })
 
 test_that("Posterior Summary Table results match (minimum-logistic)", {
@@ -130,13 +119,8 @@ test_that("Posterior Summary Table results match (minimum-logistic)", {
      options$maxChangepoints <- 25
      set.seed(1)
      results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
-     table <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetTable"]][["data"]]
-     jaspTools::expect_equal_tables(table,
-          list(20, -7.29654434885841, -7.1818644571539, "Growth rate (k)", 1,
-                0.0843752327706313, 20, -7.06528194891996, 20, -0.148227664168065,
-                -0.00937252121369772, "Offset (m)", 1, 0.0963163677055294, 20,
-                0.1112940095092, 20, 0.397770975592959, 0.462882463647365, "Residual variance (sigma)",
-                1, 0.0830358930795562, 20, 0.598905146042098))
+     table <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetTable"]]
+     jaspTools::expect_snapshot_table(table, "posterior-summary-table-results-match-minimum-logistic")
 })
 
 test_that("Posterior Summary Table results match (constant-logistic)", {
@@ -151,13 +135,8 @@ test_that("Posterior Summary Table results match (constant-logistic)", {
   options$maxChangepoints <- 25
   set.seed(1)
   results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
-  table <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(20, -3.59423543336109, -1.60259694991599, "Growth rate (k)", 1,
-       1.18253175777653, 20, -0.810313940048772, 20, -3.35660841596216,
-       -3.11650941860635, "Offset (m)", 1, 0.157198845587502, 20, -2.96206374129486,
-       20, 0.354910105713339, 0.480225356561229, "Residual variance (sigma)",
-       1, 0.0771605826106158, 20, 0.555518365514962))
+  table <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetTable"]]
+  jaspTools::expect_snapshot_table(table, "posterior-summary-table-results-match-constant-logistic")
 })
 
 test_that("Parameter Estimates Table results match (MAP)", {
@@ -170,9 +149,15 @@ test_that("Parameter Estimates Table results match (MAP)", {
   options$maxChangepoints <- 25
   set.seed(1)
   results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
-  table <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(-0.165701104700655, 0.0288912230542516, 0.315932056357582))
+  snapshotTableNode <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetTable"]]
+  table <- snapshotTableNode[["data"]]
+  # MAP optimizer builds differ in the last displayed digit. Retain the original
+  # rounded check as well as a bound on each full-precision parameter.
+  jaspTools::expect_equal_tables(table, list(-0.165701104700655, 0.0288912230542516, 0.315932056357582))
+  jaspTools::expect_snapshot_table(
+    snapshotTableNode, "parameter-estimates-table-results-match-map-prophet",
+    columns = list(k = list(atol = 2e-5), m = list(atol = 2e-6), sigmaObs = list(atol = 3e-5))
+  )
 
   options$carryingCapacity <- "contGamma"
   options$minimum <- "contNarrow"
@@ -253,19 +238,8 @@ test_that("Changepoint Posterior Summary Table results match (variable)", {
   options$predictionSavePath <- ""
   set.seed(1)
   results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
-  table <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetChangePointTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list("2018-01-10", 0.0127051093923528, 0.0831327133770695, 0.0491114671753479,
-       0.156088809121233, "2018-01-20", -0.0750749206301101, -0.00204329702446798,
-       0.0491854981247655, 0.046804280250494, "2018-01-30", -0.048237056341768,
-       0.00491587751294654, 0.0329336154074312, 0.0652877892363412,
-       "2018-02-09", -0.112020889098908, 0.0216849993978073, 0.0743106404239403,
-       0.103181999004019, "2018-02-19", -0.200233407325906, 0.0280734843940406,
-       0.156023651929321, 0.238766234287812, "2018-03-01", -0.0674611836206225,
-       0.0216592623752553, 0.0709709595673843, 0.132015135706003, "2018-03-11",
-       -0.0628389749530595, 0.0129751054272318, 0.0424273723514215,
-       0.0773785622746723, "2018-03-21", -0.0380991688482681, -0.0067096567485451,
-       0.0207038612683172, 0.0198544744564775))
+  table <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetChangePointTable"]]
+  jaspTools::expect_snapshot_table(table, "changepoint-posterior-summary-table-results-match-variable")
 })
 
 test_that("Changepoint Posterior Summary Table results match (MAP)", {

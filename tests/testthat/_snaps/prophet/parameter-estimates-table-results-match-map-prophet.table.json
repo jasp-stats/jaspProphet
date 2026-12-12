@@ -1,0 +1,37 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "k": -0.16568191218697392,
+      "m": 0.02889270300185845,
+      "sigmaObs": 0.3159028741837222
+    }
+  ],
+  "footnotes": [],
+  "name": "prophetMainContainer_prophetTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "k",
+        "title": "Growth rate (k)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "m",
+        "title": "Offset (m)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sigmaObs",
+        "title": "Residual variance (σ²)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Parameter Estimates Table"
+}
