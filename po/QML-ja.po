@@ -326,3 +326,13 @@ msgstr "飽和最小値(Saturating Minimum)"
 msgctxt "Prophet|"
 msgid "Cross validation (simulated historical forecasts)"
 msgstr "クロスバリデーション (simulated historical forecasts)"
+
+msgctxt "DataLibrary|"
+msgid "JASP Webpage Visits"
+msgstr ""
+
+msgctxt "DataLibrary|"
+msgid ""
+"Number of visits to the JASP website from January to October 2020.<br><br> "
+"<i>Data set collected by the JASP team.</i>"
+msgstr ""
