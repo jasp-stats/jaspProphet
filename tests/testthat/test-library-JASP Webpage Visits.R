@@ -6,7 +6,7 @@ context("Library: JASP Webpage Visits")
 test_that("Prophet results match", {
 
   # Run the R syntax of analysis 1 of the JASP example file on the data of the file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "JASP Webpage Visits.jasp")
+  jaspFile <- jaspTools::examplePath("JASP Webpage Visits.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspProphet::Prophet(
           data = NULL,
