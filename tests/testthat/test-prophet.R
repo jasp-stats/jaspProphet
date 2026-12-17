@@ -564,76 +564,67 @@ test_that("Parameter Plots match", {
   jaspTools::expect_equal_plots(testPlot, "residual-variance")
 })
 
-test_that("Analysis handels errors", {
+test_that("Prophet reports the relevant validation error", {
+  expectValidation <- function(options, message) {
+    set.seed(1)
+    results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
+    expect_identical(results$status, "validationError")
+    expect_match(results$results$errorMessage, message, fixed = TRUE)
+  }
+
   options <- jaspTools::analysisOptions("Prophet")
   options$dependent <- "contNormal"
   options$time <- "debString"
   options$mcmcSamples <- 10
   options$predictionSavePath <- ""
   options$periodicalPredictionNumber <- 1
-  set.seed(1)
-  results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
-  expect_identical(results[["status"]], "validationError", label = "'Time' must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)")
+  expectValidation(options, "'Time' must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)")
 
   options$time <- "dateDay"
   options$predictionType <- "nonperiodicalPrediction"
   options$nonperiodicalPredictionStart <- "xxxx"
   options$nonperiodicalPredictionEnd <- "2018-01-03"
-  set.seed(1)
-  results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
-  expect_identical(results[["status"]], "validationError", label = "'Start' for nonperiodical prediction must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)")
+  expectValidation(options, "'Start' for nonperiodical prediction must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)")
 
   options$nonperiodicalPredictionStart <- "2018-01-03"
   options$nonperiodicalPredictionEnd <- "xxxx"
-  set.seed(1)
-  results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
-  expect_identical(results[["status"]], "validationError", label = "'End' for nonperiodical prediction must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)")
+  expectValidation(options, "'End' for nonperiodical prediction must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)")
 
   options <- jaspTools::analysisOptions("Prophet")
   options$dependent <- "contNormal"
-  options$time <- "debString"
-  options$changepoints <- "contBinom"
+  options$time <- "dateDay"
+  options$changepoints <- "contcor1"
   options$mcmcSamples <- 10
   options$predictionSavePath <- ""
   options$periodicalPredictionNumber <- 1
-  set.seed(1)
-  results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
-  expect_identical(results[["status"]], "validationError", label = "'Changepoints' must be a logical variable (e.g., 0/1)")
+  expectValidation(options, "'Changepoints' must be a logical variable (e.g., 0/1)")
 
   options$changepoints <- ""
-  options$historyIndicator <- "contBinom"
-  set.seed(1)
-  results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
-  expect_identical(results[["status"]], "validationError", label = "'History Indicator' must be a logical variable (e.g., 0/1)")
+  options$historyIndicator <- "contcor1"
+  expectValidation(options, "'Include in Training' must be a logical variable (e.g., 0/1)")
 
   options$historyIndicator <- ""
   options$carryingCapacity <- "contcor1"
   options$minimum <- "contNarrow"
   options$historyIndicator <- "histIdx"
   options$growth <- "logistic"
-  set.seed(1)
-  results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
-  expect_identical(results[["status"]], "validationError", label = "'Carrying Capacity' must always be larger than 'Saturating Minimum'")
+  expectValidation(options, "'Carrying Capacity' must always be larger than 'Saturating Minimum'")
 
   options$minimum <- ""
   options$logisticGrowthSaturatingMin <- 0
-  set.seed(1)
-  results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
-  expect_identical(results[["status"]], "validationError", label = "'Carrying Capacity' must always be larger than 'Constant saturating minimum'")
+  expectValidation(options, "'Carrying Capacity' must always be larger than 'Constant saturating minimum'")
 
   options$carryingCapacity <- ""
-  options$logisticGrowthCarryingCapacity <- -1
-  options$minimum <- "contNarrow"
-  set.seed(1)
-  results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
-  expect_identical(results[["status"]], "validationError", label = "'Constant carrying capacity' must always be larger than 'Saturating Minimum'")
+  # The first minimum is 0.78, but the second is 1.66.
+  options$logisticGrowthCarryingCapacity <- 1
+  options$minimum <- "contGamma"
+  expectValidation(options, "'Constant carrying capacity' must always be larger than 'Saturating Minimum'")
 
   options$minimum <- ""
   options$historyIndicator <- ""
+  options$logisticGrowthCarryingCapacity <- -1
   options$logisticGrowthSaturatingMin <- 0
-  set.seed(1)
-  results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
-  expect_identical(results[["status"]], "validationError", label = "'Constant carrying capacity' must always be larger than 'Constant saturating minimum'")
+  expectValidation(options, "'Constant carrying capacity' must always be larger than 'Constant saturating minimum'")
 
   options <- jaspTools::analysisOptions("Prophet")
   options$dependent <- "contNormal"
@@ -647,9 +638,7 @@ test_that("Analysis handels errors", {
                                      priorSigma = 10,
                                      fourierOrder = 3,
                                      mode = "additive"))
-  set.seed(1)
-  results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
-  expect_identical(results[["status"]], "validationError", label = "Seasonality names must only contain letters, number, dots, or underscores and must start with letters or dots that are not followed by a number")
+  expectValidation(options, "Seasonality names must only contain letters, number, dots, or underscores and must start with letters or dots that are not followed by a number")
 
   options <- jaspTools::analysisOptions("Prophet")
   options$dependent <- "contNormal"
@@ -659,9 +648,7 @@ test_that("Analysis handels errors", {
   options$mcmcSamples <- 10
   options$predictionSavePath <- ""
   options$periodicalPredictionNumber <- 1
-  set.seed(1)
-  results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
-  expect_identical(results[["status"]], "validationError", label = "'Carrying Capacity' must be supplied for predictions")
+  expectValidation(options, "'Carrying Capacity' is also supplied for the predicted period.")
 
   options <- jaspTools::analysisOptions("Prophet")
   options$dependent <- "contNormal"
@@ -670,7 +657,5 @@ test_that("Analysis handels errors", {
   options$mcmcSamples <- 10
   options$predictionSavePath <- ""
   options$periodicalPredictionNumber <- 1
-  set.seed(1)
-  results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
-  expect_identical(results[["status"]], "validationError", label = "'Covariates' must be supplied for predictions")
+  expectValidation(options, "the covariates are also observed for the predicted period.")
 })
