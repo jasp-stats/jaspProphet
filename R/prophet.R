@@ -133,7 +133,7 @@ ProphetInternal <- function(jaspResults, dataset = NULL, options) {
       if (options$growth == "logistic" && options$carryingCapacity == "") {
         if (options$minimum != "") {
           floor <- dataset[[encodeColNames(options$minimum)]]
-          if (options$logisticGrowthCarryingCapacity <= floor)
+          if (any(options$logisticGrowthCarryingCapacity <= floor))
             return(gettext("'Constant carrying capacity' must always be larger than 'Saturating Minimum'"))
         } else {
           if (options$logisticGrowthCarryingCapacity <= options$logisticGrowthSaturatingMin)
