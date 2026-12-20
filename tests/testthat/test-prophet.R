@@ -1,5 +1,7 @@
 context("Prophet")
 
+# Reproduce the Stan seeds used by these references before jaspBase 0.20.5.
+
 # Make sure to run the test for plots with date axes on a system with English language
 # because months and weekdays will be displayed depending on that
 
@@ -16,7 +18,7 @@ test_that("Posterior Summary Table results match (linear)", {
 
   for (i in 1:6) {
     options$time <- dateTimeVarNames[i]
-    set.seed(1)
+    withr::local_seed(1, .rng_sample_kind = "Rounding")
     results <- jaspTools::runAnalysis(name = "Prophet", dataset = "prophetTest.csv", options = options)
     table <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetTable"]][["data"]]
     jaspTools::expect_equal_tables(table,
@@ -42,7 +44,7 @@ test_that("Posterior Summary Table results match (logistic)", {
   for (i in 1:6) {
     options$time <- dateTimeVarNames[i]
     options$periodicalPredictionUnit <- dateTimeUnits[i]
-    set.seed(1)
+    withr::local_seed(1, .rng_sample_kind = "Rounding")
     results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
     table <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetTable"]][["data"]]
     jaspTools::expect_equal_tables(table,
@@ -73,7 +75,7 @@ test_that("Posterior Summary Table results match (covariates-linear)", {
     standardize = TRUE,
     mode = "additive"))
   options$predictionSavePath <- ""
-  set.seed(1)
+  withr::local_seed(1, .rng_sample_kind = "Rounding")
   results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
   table <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetTable"]]
   jaspTools::expect_snapshot_table(table, "posterior-summary-table-results-match-covariates-linear")
@@ -100,7 +102,7 @@ test_that("Posterior Summary Table results match (covariates-logistic)", {
     standardize = TRUE,
     mode = "additive"))
   options$predictionSavePath <- ""
-  set.seed(1)
+  withr::local_seed(1, .rng_sample_kind = "Rounding")
   results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
   table <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetTable"]]
   jaspTools::expect_snapshot_table(table, "posterior-summary-table-results-match-covariates-logistic")
@@ -117,7 +119,7 @@ test_that("Posterior Summary Table results match (minimum-logistic)", {
      options$growth <- "logistic"
      options$predictionSavePath <- ""
      options$maxChangepoints <- 25
-     set.seed(1)
+     withr::local_seed(1, .rng_sample_kind = "Rounding")
      results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
      table <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetTable"]]
      jaspTools::expect_snapshot_table(table, "posterior-summary-table-results-match-minimum-logistic")
@@ -133,7 +135,7 @@ test_that("Posterior Summary Table results match (constant-logistic)", {
   options$growth <- "logistic"
   options$predictionSavePath <- ""
   options$maxChangepoints <- 25
-  set.seed(1)
+  withr::local_seed(1, .rng_sample_kind = "Rounding")
   results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
   table <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetTable"]]
   jaspTools::expect_snapshot_table(table, "posterior-summary-table-results-match-constant-logistic")
@@ -147,7 +149,7 @@ test_that("Parameter Estimates Table results match (MAP)", {
   options$estimation <- "map"
   options$predictionSavePath <- ""
   options$maxChangepoints <- 25
-  set.seed(1)
+  withr::local_seed(1, .rng_sample_kind = "Rounding")
   results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
   snapshotTableNode <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetTable"]]
   table <- snapshotTableNode[["data"]]
@@ -163,7 +165,7 @@ test_that("Parameter Estimates Table results match (MAP)", {
   options$minimum <- "contNarrow"
   options$historyIndicator <- "histIdx"
   options$growth <- "logistic"
-  set.seed(1)
+  withr::local_seed(1, .rng_sample_kind = "Rounding")
   results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
   table <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetTable"]][["data"]]
 
@@ -220,7 +222,7 @@ test_that("Changepoint Posterior Summary Table results match (automatic)", {
 
   for (i in 1:6) {
     options$time <- dateTimeVarNames[i]
-    set.seed(1)
+    withr::local_seed(1, .rng_sample_kind = "Rounding")
     results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
     table <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetChangePointTable"]][["data"]]
     jaspTools::expect_equal_tables(table,
@@ -236,7 +238,7 @@ test_that("Changepoint Posterior Summary Table results match (variable)", {
   options$mcmcSamples <- 10
   options$changePointTable <- TRUE
   options$predictionSavePath <- ""
-  set.seed(1)
+  withr::local_seed(1, .rng_sample_kind = "Rounding")
   results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
   table <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetChangePointTable"]]
   jaspTools::expect_snapshot_table(table, "changepoint-posterior-summary-table-results-match-variable")
@@ -267,7 +269,7 @@ test_that("Changepoint Posterior Summary Table results match (MAP)", {
 
   for (i in 1:6) {
     options$time <- dateTimeVarNames[i]
-    set.seed(1)
+    withr::local_seed(1, .rng_sample_kind = "Rounding")
     results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
     table <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetChangePointTable"]][["data"]]
     jaspTools::expect_equal_tables(table,
@@ -294,7 +296,7 @@ test_that("Simulated Historical Forecasts Table results match", {
     options$time <- dateTimeVarNames[i]
     options$periodicalPredictionUnit <- dateTimeUnits[i]
     options$crossValidationUnit <- dateTimeUnits[i]
-    set.seed(1)
+    withr::local_seed(1, .rng_sample_kind = "Rounding")
     results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
     table <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetModelEvaluationTable"]][["data"]]
     jaspTools::expect_equal_tables(table,
@@ -329,7 +331,7 @@ test_that("Simulated Historical Forecasts Table results match (MAP)", {
     options$time <- dateTimeVarNames[i]
     options$periodicalPredictionUnit <- dateTimeUnits[i]
     options$crossValidationUnit <- dateTimeUnits[i]
-    set.seed(1)
+    withr::local_seed(1, .rng_sample_kind = "Rounding")
     results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
     table <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetModelEvaluationTable"]][["data"]]
     jaspTools::expect_equal_tables(table,
@@ -353,7 +355,7 @@ test_that("History Plot matches", {
   for (i in 1:6) {
     options$time <- dateTimeVarNames[i]
     options$periodicalPredictionUnit <- dateTimeUnits[i]
-    set.seed(1)
+    withr::local_seed(1, .rng_sample_kind = "Rounding")
     results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
     plotName <- results[["results"]][["historyPlot"]][["data"]]
     testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
@@ -374,7 +376,7 @@ test_that("Overall Forecast Plot matches", {
   for (i in 1:6) {
     options$time <- dateTimeVarNames[i]
     options$periodicalPredictionUnit <- dateTimeUnits[i]
-    set.seed(1)
+    withr::local_seed(1, .rng_sample_kind = "Rounding")
     results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
     plotName <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetForecastPlots"]][["collection"]][["prophetMainContainer_prophetForecastPlots_prophetOverallForecastPlot"]][["data"]]
     testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
@@ -387,7 +389,7 @@ test_that("Overall Forecast Plot matches", {
   options$historyIndicator <- "histIdx"
   options$forecastPlotOverallCarryingCapacity <- TRUE
   options$forecastPlotOverallSaturatingMinimum <- TRUE
-  set.seed(1)
+  withr::local_seed(1, .rng_sample_kind = "Rounding")
   results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
   plotName <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetForecastPlots"]][["collection"]][["prophetMainContainer_prophetForecastPlots_prophetOverallForecastPlot"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
@@ -402,7 +404,7 @@ test_that("Trend Forecast Plot matches", {
   options$forecastPlotTrend <- TRUE
   options$predictionSavePath <- ""
   options$periodicalPredictionNumber <- 1
-  set.seed(1)
+  withr::local_seed(1, .rng_sample_kind = "Rounding")
   options$maxChangepoints <- 25
   results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
   plotName <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetForecastPlots"]][["collection"]][["prophetMainContainer_prophetForecastPlots_prophetTrendForecastPlot"]][["data"]]
@@ -427,7 +429,7 @@ test_that("Seasonality Plot matches", {
                                         priorSigma = 10,
                                         fourierOrder = 3,
                                         mode = "additive"))
-    set.seed(1)
+    withr::local_seed(1, .rng_sample_kind = "Rounding")
     results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
     plotName <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetSeasonalityPlots"]][["collection"]][["prophetMainContainer_prophetSeasonalityPlots_custom"]][["data"]]
     testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
@@ -442,7 +444,7 @@ test_that("Seasonality Plot matches", {
                                         priorSigma = 10,
                                         fourierOrder = 3,
                                         mode = "multiplicative"))
-  set.seed(1)
+  withr::local_seed(1, .rng_sample_kind = "Rounding")
   results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
   plotName <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetSeasonalityPlots"]][["collection"]][["prophetMainContainer_prophetSeasonalityPlots_custom"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
@@ -466,7 +468,7 @@ test_that("Covariate Plot matches", {
   for (i in 1:6) {
     options$time <- dateTimeVarNames[i]
     options$periodicalPredictionUnit <- dateTimeUnits[i]
-    set.seed(1)
+    withr::local_seed(1, .rng_sample_kind = "Rounding")
     results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
     plotName <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetCovariatePlots"]][["collection"]][["prophetMainContainer_prophetCovariatePlots_contcor1"]][["data"]]
     testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
@@ -477,7 +479,7 @@ test_that("Covariate Plot matches", {
   options$periodicalPredictionUnit <- "days"
   options$assignedCovariates[[1]][["mode"]] <- "multiplicative"
 
-  set.seed(1)
+  withr::local_seed(1, .rng_sample_kind = "Rounding")
   results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
   plotName <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetCovariatePlots"]][["collection"]][["prophetMainContainer_prophetCovariatePlots_contcor1"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
@@ -503,7 +505,7 @@ test_that("Performance Plots match", {
     options$time <- dateTimeVarNames[i]
     options$periodicalPredictionUnit <- dateTimeUnits[i]
     options$crossValidationUnit <- dateTimeUnits[i]
-    set.seed(1)
+    withr::local_seed(1, .rng_sample_kind = "Rounding")
     results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
 
     plotName <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetEvaluationPlots"]][["collection"]][["prophetMainContainer_prophetEvaluationPlots_prophetPerformancePlotMse"]][["data"]]
@@ -531,7 +533,7 @@ test_that("Changepoint Plot matches", {
   for (i in 1:6) {
     options$time <- dateTimeVarNames[i]
     options$periodicalPredictionUnit <- dateTimeUnits[i]
-    set.seed(1)
+    withr::local_seed(1, .rng_sample_kind = "Rounding")
     results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
 
     plotName <- results[["results"]][["prophetMainContainer"]][["collection"]][["prophetMainContainer_prophetParameterPlots"]][["collection"]][["prophetMainContainer_prophetParameterPlots_prophetParameterPlotDelta"]][["data"]]
@@ -547,7 +549,7 @@ test_that("Parameter Plots match", {
   options$mcmcSamples <- 10
   options$posteriorPlot <- TRUE
   options$predictionSavePath <- ""
-  set.seed(1)
+  withr::local_seed(1, .rng_sample_kind = "Rounding")
   options$maxChangepoints <- 25
   results <- jaspTools::runAnalysis("Prophet", "prophetTest.csv", options)
 
