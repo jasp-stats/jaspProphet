@@ -15,6 +15,8 @@
 ---
 
 # jaspProphet (development version)
+## Fixed
+* Logistic growth now reports a validation error when the constant carrying capacity is at or below the saturating minimum in any row.
 
 
 
