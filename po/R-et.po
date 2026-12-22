@@ -2,200 +2,222 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspProphet 0.96.3\n"
 "POT-Creation-Date: 2026-04-25 04:44\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-23 19:51+0000\n"
+"Last-Translator: Rauno Salupere <rauno.salupere@gmail.com>\n"
+"Language-Team: Estonian <https://hosted.weblate.org/projects/jasp/"
+"jaspprophet-r/et/>\n"
 "Language: et\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "'Time' must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)"
-msgstr ""
+msgstr "'Aeg' peab olema kuupäevalaadses vormingus (nt yyyy-mm-dd hh:mm:ss)"
 
 msgid "'Start' for nonperiodical prediction must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)"
 msgstr ""
+"Mitteperioodilise prognoosi 'Algus' peab olema kuupäevalaadses vormingus (nt "
+"yyyy-mm-dd hh:mm:ss)"
 
 msgid "'End' for nonperiodical prediction must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)"
 msgstr ""
+"Mitteperioodilise prognoosi 'Lõpp' peab olema kuupäevalaadses vormingus (nt "
+"yyyy-mm-dd hh:mm:ss)"
 
 msgid "'Changepoints' must be a logical variable (e.g., 0/1)"
-msgstr ""
+msgstr "'Muutuspunktid' peab olema loogiline tunnus (nt 0/1)"
 
 msgid "'Include in Training' must be a logical variable (e.g., 0/1)"
-msgstr ""
+msgstr "'Kaasa treeningandmetesse' peab olema loogiline tunnus (nt 0/1)"
 
 msgid "'Carrying Capacity' must always be larger than 'Saturating Minimum'"
-msgstr ""
+msgstr "'Kandevõime' peab alati olema suurem kui 'Küllastusmiinimum'"
 
 msgid "'Carrying Capacity' must always be larger than 'Constant saturating minimum'"
-msgstr ""
+msgstr "'Kandevõime' peab alati olema suurem kui 'Konstantne küllastusmiinimum'"
 
 msgid "'Constant carrying capacity' must always be larger than 'Saturating Minimum'"
-msgstr ""
+msgstr "'Konstantne kandevõime' peab alati olema suurem kui 'Küllastusmiinimum'"
 
 msgid "'Constant carrying capacity' must always be larger than 'Constant saturating minimum'"
 msgstr ""
+"'Konstantne kandevõime' peab alati olema suurem kui 'Konstantne "
+"küllastusmiinimum'"
 
 msgid "Seasonality names must only contain letters, number, dots, or underscores and must start with letters or dots that are not followed by a number"
 msgstr ""
+"Sesoonsuse nimed tohivad sisaldada ainult tähti, numbreid, punkte või "
+"alakriipse ning peavad algama tähe või punktiga, millele ei järgne number"
 
 msgid "When 'Carrying Capacity' is used in the model, predictions cannot be carried out unless 'Carrying Capacity' is also supplied for the predicted period."
 msgstr ""
+"Kui mudelis kasutatakse tunnust 'Kandevõime', ei saa prognoose teha, kui "
+"'Kandevõime' pole ka prognoositava perioodi jaoks antud."
 
 msgid "When 'Covariates' are used in the model, predictions cannot be carried out unless the covariates are also observed for the predicted period."
 msgstr ""
+"Kui mudelis kasutatakse kovariaate, ei saa prognoosida, kui kovariaate pole "
+"prognoositava perioodi kohta samuti vaadeldud."
 
 msgid "Prophet failed to compute any results. It is possible that the analysis even failed to compute the initial log-likelihood. Check whether the model specification is plausible. Internal error message from 'prophet': %s."
 msgstr ""
+"Prophet ei suutnud ühtegi tulemust arvutada. Võimalik, et analüüsil ei "
+"õnnestunud arvutada isegi esialgset logaritmilist tõepära. Kontrollige, kas "
+"mudeli määratlus on usutav. Paketi 'prophet' sisemine veateade: %s."
 
 msgid "Growth rate (k)"
-msgstr ""
+msgstr "Kasvumäär (k)"
 
 msgid "Offset (m)"
-msgstr ""
+msgstr "Nihe (m)"
 
 msgid "Residual variance (σ²)"
-msgstr ""
+msgstr "Jääkdispersioon (σ²)"
 
 msgid "Posterior Summary Table"
-msgstr ""
+msgstr "Järeljaotuse koondtabel"
 
 msgid "%s%% CI"
-msgstr ""
+msgstr "%s%% CI"
 
 msgid "Parameter"
-msgstr ""
+msgstr "Parameeter"
 
 msgid "Mean"
-msgstr ""
+msgstr "Keskmine"
 
 msgid "SD"
-msgstr ""
+msgstr "SD"
 
 msgid "Lower"
-msgstr ""
+msgstr "Alumine"
 
 msgid "Upper"
-msgstr ""
+msgstr "Ülemine"
 
 msgid "R-hat"
-msgstr ""
+msgstr "R-hat"
 
 msgid "ESS (bulk)"
-msgstr ""
+msgstr "ESS (keskosa)"
 
 msgid "ESS (tail)"
-msgstr ""
+msgstr "ESS (saba)"
 
 msgid "Prophet might need a long time to compute the results. You can try it first with fewer MCMC samples to see if it works and if you specified the model correctly (e.g., set 'Samples = 10' in the 'Model' section)."
 msgstr ""
+"Prophet võib tulemuste arvutamiseks vajada palju aega. Proovige esmalt "
+"väiksema arvu MCMC-väljavõtetega, et näha, kas see töötab ja kas määrasite "
+"mudeli õigesti (nt määrake jaotises 'Mudel' 'Valimid = 10')."
 
 msgid "Residual variance (sigma)"
-msgstr ""
+msgstr "Jääkdispersioon (sigma)"
 
 msgid "Changepoint Estimates Table"
-msgstr ""
+msgstr "Muutuspunktide hinnangute tabel"
 
 msgid "Changepoint Posterior Summary Table"
-msgstr ""
+msgstr "Muutuspunktide järeljaotuse koondtabel"
 
 msgid "Changepoint"
-msgstr ""
+msgstr "Muutuspunkt"
 
 msgid "Change in growth rate (δ)"
-msgstr ""
+msgstr "Kasvumäära muutus (δ)"
 
 msgid "Simulated Historical Forecasts Table"
-msgstr ""
+msgstr "Simuleeritud ajalooliste prognooside tabel"
 
 msgid "Horizon"
-msgstr ""
+msgstr "Horisont"
 
 msgid "MSE"
-msgstr ""
+msgstr "MSE"
 
 msgid "RMSE"
-msgstr ""
+msgstr "RMSE"
 
 msgid "MAPE"
-msgstr ""
+msgstr "MAPE"
 
 msgid "'Start' must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)"
-msgstr ""
+msgstr "'Algus' peab olema kuupäevalaadses vormingus (nt yyyy-mm-dd hh:mm:ss)"
 
 msgid "'End' must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)"
-msgstr ""
+msgstr "'Lõpp' peab olema kuupäevalaadses vormingus (nt yyyy-mm-dd hh:mm:ss)"
 
 msgid "Forecast Plots"
-msgstr ""
+msgstr "Prognoosigraafikud"
 
 msgid "Cannot draw forecast plots; no forecasts computed."
-msgstr ""
+msgstr "Prognoosigraafikuid ei saa joonistada; prognoose pole arvutatud."
 
 msgid "Overall"
-msgstr ""
+msgstr "Üldine"
 
 msgid "Trend"
-msgstr ""
+msgstr "Trend"
 
 msgid "Seasonality Plots"
-msgstr ""
+msgstr "Sesoonsuse graafikud"
 
 msgid "Time (min:sec)"
-msgstr ""
+msgstr "Aeg (min:s)"
 
 msgid "Time (hour:min)"
-msgstr ""
+msgstr "Aeg (tund:min)"
 
 msgid "Time (hour)"
-msgstr ""
+msgstr "Aeg (tund)"
 
 msgid "Weekday"
-msgstr ""
+msgstr "Nädalapäev"
 
 msgid "Time (day)"
-msgstr ""
+msgstr "Aeg (päev)"
 
 msgid "Time (month-day)"
-msgstr ""
+msgstr "Aeg (kuu-päev)"
 
 msgid "Time (month)"
-msgstr ""
+msgstr "Aeg (kuu)"
 
 msgid "Time (year)"
-msgstr ""
+msgstr "Aeg (aasta)"
 
 msgid "Please enter valid 'Start' and 'End' arguments for nonperiodical prediction (e.g., yyyy-mm-dd hh:mm:ss)"
 msgstr ""
+"Palun sisestage mitteperioodilise prognoosi jaoks sobivad argumendid 'Algus' "
+"ja 'Lõpp' (nt yyyy-mm-dd hh:mm:ss)"
 
 msgid "Covariate Plots"
-msgstr ""
+msgstr "Kovariaatide graafikud"
 
 msgid "Performance Plots"
-msgstr ""
+msgstr "Kvaliteedigraafikud"
 
 msgid "Parameter Plots"
-msgstr ""
+msgstr "Parameetrite graafikud"
 
 msgid "Changepoint Plot"
-msgstr ""
+msgstr "Muutuspunktide graafik"
 
 msgid "Change in growth rate"
-msgstr ""
+msgstr "Kasvumäära muutus"
 
 msgid "Posterior Distributions"
-msgstr ""
+msgstr "Järeljaotused"
 
 msgid "Growth rate"
-msgstr ""
+msgstr "Kasvumäär"
 
 msgid "Offset"
-msgstr ""
+msgstr "Nihkeliige"
 
 msgid "Residual variance"
-msgstr ""
+msgstr "Jääkdispersioon"
 
 msgid "Density"
-msgstr ""
+msgstr "Tihedus"
