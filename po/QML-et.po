@@ -1,0 +1,345 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Qt-Contexts: true\n"
+"Language: et\n"
+"Last-Translator: Rauno Salupere <rauno.salupere@gmail.com>\n"
+"Language-Team: Estonian <https://hosted.weblate.org/projects/jasp/"
+"jaspprophet-qml/et/>\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"PO-Revision-Date: 2026-12-23 19:51+0000\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+msgctxt "Description|"
+msgid "Prophet"
+msgstr "Prophet"
+
+msgctxt "Description|"
+msgid "This module offers a simple model for time series prediction."
+msgstr "See moodul pakub lihtsat mudelit aegridade prognoosimiseks."
+
+msgctxt "Prophet|"
+msgid "Dependent Variable"
+msgstr "Sõltuv tunnus"
+
+msgctxt "Prophet|"
+msgid "Time"
+msgstr "Aeg"
+
+msgctxt "Prophet|"
+msgid "Changepoints"
+msgstr "Muutuspunktid"
+
+msgctxt "Prophet|"
+msgid "Carrying Capacity"
+msgstr "Kandevõime"
+
+msgctxt "Prophet|"
+msgid "Saturating Minimum"
+msgstr "Küllastusmiinimum"
+
+msgctxt "Prophet|"
+msgid "Covariates"
+msgstr "Kovariaadid"
+
+msgctxt "Prophet|"
+msgid "Include in Training"
+msgstr "Kaasa treeningandmetesse"
+
+msgctxt "Prophet|"
+msgid "History plot"
+msgstr "Ajaloo graafik"
+
+msgctxt "Prophet|"
+msgid "Points"
+msgstr "Punktid"
+
+msgctxt "Prophet|"
+msgid "Line"
+msgstr "Joon"
+
+msgctxt "Prophet|"
+msgid "Both"
+msgstr "Mõlemad"
+
+msgctxt "Prophet|"
+msgid "Plot time interval"
+msgstr "Graafiku ajavahemik"
+
+msgctxt "Prophet|"
+msgid "Start"
+msgstr "Algus"
+
+msgctxt "Prophet|"
+msgid "End"
+msgstr "Lõpp"
+
+msgctxt "Prophet|"
+msgid "Growth"
+msgstr "Kasv"
+
+msgctxt "Prophet|"
+msgid "Linear"
+msgstr "Lineaarne"
+
+msgctxt "Prophet|"
+msgid "Logistic"
+msgstr "Logistiline jaotus"
+
+msgctxt "Prophet|"
+msgid "Model"
+msgstr "Mudel"
+
+msgctxt "Prophet|"
+msgid "Automatic Changepoints"
+msgstr "Automaatsed muutuspunktid"
+
+msgctxt "Prophet|"
+msgid "Max. changepoints"
+msgstr "Max muutuspunktide arv"
+
+msgctxt "Prophet|"
+msgid "Changepoint range"
+msgstr "Muutuspunktide vahemik"
+
+msgctxt "Prophet|"
+msgid "Laplace prior τ"
+msgstr "Laplace'i eeljaotus τ"
+
+msgctxt "Prophet|"
+msgid "Estimation"
+msgstr "Hindamine"
+
+msgctxt "Prophet|"
+msgid "Maximum a posteriori"
+msgstr "Maksimaalne järeltõenäosus (MAP)"
+
+msgctxt "Prophet|"
+msgid "Markov chain Monte Carlo"
+msgstr "Markovi ahela Monte Carlo"
+
+msgctxt "Prophet|"
+msgid "Samples"
+msgstr "Valimid"
+
+msgctxt "Prophet|"
+msgid "Uncertainty"
+msgstr "Määramatus"
+
+msgctxt "Prophet|"
+msgid "Prediction interval level"
+msgstr "Prognoosivahemiku nivoo"
+
+msgctxt "Prophet|"
+msgid "Prediction interval samples"
+msgstr "Prognoosivahemiku väljavõtted"
+
+msgctxt "Prophet|"
+msgid "Credible interval level"
+msgstr "Usutavusvahemiku nivoo"
+
+msgctxt "Prophet|"
+msgid ""
+"Covariates                                                  Normal prior "
+"σ²                 Standardize                 Mode"
+msgstr ""
+"Kovariaadid                                                 Normaalne "
+"eeljaotus σ²          Standardi                   Režiim"
+
+msgctxt "Prophet|"
+msgid "Additive"
+msgstr "Aditiivne"
+
+msgctxt "Prophet|"
+msgid "Multiplicative"
+msgstr "Multiplikatiivne"
+
+msgctxt "Prophet|"
+msgid "Seasonalities"
+msgstr "Sesoonsused"
+
+msgctxt "Prophet|"
+msgid "Name"
+msgstr "Nimi"
+
+msgctxt "Prophet|"
+msgid "Period"
+msgstr "Periood"
+
+msgctxt "Prophet|"
+msgid "Unit"
+msgstr "Ühik"
+
+msgctxt "Prophet|"
+msgid "Normal prior σ²"
+msgstr "Normaalne eeljaotus σ²"
+
+msgctxt "Prophet|"
+msgid "Fourier order"
+msgstr "Fourier' järk"
+
+msgctxt "Prophet|"
+msgid "Mode"
+msgstr "Mood"
+
+msgctxt "Prophet|"
+msgid "Seconds"
+msgstr "Sekundid"
+
+msgctxt "Prophet|"
+msgid "Minutes"
+msgstr "Minutid"
+
+msgctxt "Prophet|"
+msgid "Hours"
+msgstr "Tunnid"
+
+msgctxt "Prophet|"
+msgid "Days"
+msgstr "Päevad"
+
+msgctxt "Prophet|"
+msgid "Weeks"
+msgstr "Nädalad"
+
+msgctxt "Prophet|"
+msgid "Years"
+msgstr "Aastad"
+
+msgctxt "Prophet|"
+msgid "Prediction"
+msgstr "Prognoos"
+
+msgctxt "Prophet|"
+msgid "Periodical"
+msgstr "Perioodiline"
+
+msgctxt "Prophet|"
+msgid "Number of periods"
+msgstr "Perioodide arv"
+
+msgctxt "Prophet|"
+msgid "Nonperiodical"
+msgstr "Mitteperioodiline"
+
+msgctxt "Prophet|"
+msgid "Save predictions"
+msgstr "Salvesta prognoosid"
+
+msgctxt "Prophet|"
+msgid "Evaluation"
+msgstr "Hindamine"
+
+msgctxt "Prophet|"
+msgid "Horizon"
+msgstr "Horisont"
+
+msgctxt "Prophet|"
+msgid "Period between cutoffs"
+msgstr "Lõikepunktide vaheline periood"
+
+msgctxt "Prophet|"
+msgid "Initial training time"
+msgstr "Esialgse treeningu aeg"
+
+msgctxt "Prophet|"
+msgid "Performance metrics"
+msgstr "Kvaliteedinäitajad"
+
+msgctxt "Prophet|"
+msgid "Mean squared error (MSE)"
+msgstr "Keskmine ruutviga (MSE)"
+
+msgctxt "Prophet|"
+msgid "Root mean squared error (RMSE)"
+msgstr "Ruutkeskmine viga (RMSE)"
+
+msgctxt "Prophet|"
+msgid "Mean absolute percentage error (MAPE)"
+msgstr "Keskmine absoluutne protsentviga (MAPE)"
+
+msgctxt "Prophet|"
+msgid "Changepoint table"
+msgstr "Muutuspunktide tabel"
+
+msgctxt "Prophet|"
+msgid "Plots"
+msgstr "Graafikud"
+
+msgctxt "Prophet|"
+msgid "Forecast Plots"
+msgstr "Prognoosigraafikud"
+
+msgctxt "Prophet|"
+msgid "Overall"
+msgstr "Üldine"
+
+msgctxt "Prophet|"
+msgid "Show data points"
+msgstr "Näita andmepunkte"
+
+msgctxt "Prophet|"
+msgid "Show carrying capacity"
+msgstr "Näita kandevõimet"
+
+msgctxt "Prophet|"
+msgid "Show changepoints"
+msgstr "Näita muutuspunkte"
+
+msgctxt "Prophet|"
+msgid "Show saturating minimum"
+msgstr "Näita küllastusmiinimumi"
+
+msgctxt "Prophet|"
+msgid "Trend"
+msgstr "Trend"
+
+msgctxt "Prophet|"
+msgid "Seasonality Plots"
+msgstr "Sesoonsuse graafikud"
+
+msgctxt "Prophet|"
+msgid "Covariate Plots"
+msgstr "Kovariaatide graafikud"
+
+msgctxt "Prophet|"
+msgid "Performance Plots"
+msgstr "Kvaliteedigraafikud"
+
+msgctxt "Prophet|"
+msgid "Parameter Plots"
+msgstr "Parameetrite graafikud"
+
+msgctxt "Prophet|"
+msgid "Changepoint plot"
+msgstr "Muutuspunktide graafik"
+
+msgctxt "Prophet|"
+msgid "Posterior distributions"
+msgstr "Järeljaotused"
+
+msgctxt "Prophet|"
+msgid "Carrying capacity"
+msgstr "Kandevõime"
+
+msgctxt "Prophet|"
+msgid "Saturating minimum"
+msgstr "Küllastusmiinimum"
+
+msgctxt "Prophet|"
+msgid "Cross validation (simulated historical forecasts)"
+msgstr "Ristvalideerimine (simuleeritud ajaloolised prognoosid)"
+
+msgctxt "DataLibrary|"
+msgid "JASP Webpage Visits"
+msgstr "JASP-i veebilehe külastused"
+
+msgctxt "DataLibrary|"
+msgid ""
+"Number of visits to the JASP website from January to October 2020.<br><br> "
+"<i>Data set collected by the JASP team.</i>"
+msgstr ""
+"JASP-i veebilehe külastuste arv 2020. aasta jaanuarist oktoobrini.<br><br> "
+"<i>Andmestiku kogus JASP-i meeskond.</i>"
