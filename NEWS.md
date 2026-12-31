@@ -16,6 +16,9 @@
 
 # jaspProphet (development version)
 
+## Fixed
+* Make the MAP parameter estimates title and the custom seasonality name placeholder translatable.
+
 
 
 ---

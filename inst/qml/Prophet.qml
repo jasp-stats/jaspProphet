@@ -273,7 +273,7 @@ Form
 							{
 								name: "name"
 								fieldWidth: 100 * preferencesModel.uiScale
-								placeholderText: "Yearly"
+								placeholderText: qsTr("Yearly")
 							}
 						}
 						Row
