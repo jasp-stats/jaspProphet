@@ -1,0 +1,346 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Qt-Contexts: true\n"
+"Language: sv\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspprophet-"
+"qml/sv/>\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"PO-Revision-Date: 2026-12-31 05:29+0000\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+msgctxt "Description|"
+msgid "Prophet"
+msgstr "Prophet"
+
+msgctxt "Description|"
+msgid "This module offers a simple model for time series prediction."
+msgstr "Denna modul erbjuder en enkel modell för prognoser av tidsserier."
+
+msgctxt "Prophet|"
+msgid "Dependent Variable"
+msgstr "Beroende variabel"
+
+msgctxt "Prophet|"
+msgid "Time"
+msgstr "Tid"
+
+msgctxt "Prophet|"
+msgid "Changepoints"
+msgstr "Brytpunkter"
+
+msgctxt "Prophet|"
+msgid "Carrying Capacity"
+msgstr "Övre mättnadsgräns"
+
+msgctxt "Prophet|"
+msgid "Saturating Minimum"
+msgstr "Nedre mättnadsgräns"
+
+msgctxt "Prophet|"
+msgid "Covariates"
+msgstr "Kovariater"
+
+msgctxt "Prophet|"
+msgid "Include in Training"
+msgstr "Ta med vid träning"
+
+msgctxt "Prophet|"
+msgid "History plot"
+msgstr "Diagram över historiska data"
+
+msgctxt "Prophet|"
+msgid "Points"
+msgstr "Punkter"
+
+msgctxt "Prophet|"
+msgid "Line"
+msgstr "Linje"
+
+msgctxt "Prophet|"
+msgid "Both"
+msgstr "Båda"
+
+msgctxt "Prophet|"
+msgid "Plot time interval"
+msgstr "Tidsintervall i diagrammet"
+
+msgctxt "Prophet|"
+msgid "Start"
+msgstr "Start"
+
+msgctxt "Prophet|"
+msgid "End"
+msgstr "Slut"
+
+msgctxt "Prophet|"
+msgid "Growth"
+msgstr "Tillväxt"
+
+msgctxt "Prophet|"
+msgid "Linear"
+msgstr "Linjär"
+
+msgctxt "Prophet|"
+msgid "Logistic"
+msgstr "Logistisk"
+
+msgctxt "Prophet|"
+msgid "Model"
+msgstr "Modell"
+
+msgctxt "Prophet|"
+msgid "Automatic Changepoints"
+msgstr "Automatiska brytpunkter"
+
+msgctxt "Prophet|"
+msgid "Max. changepoints"
+msgstr "Högsta antal brytpunkter"
+
+msgctxt "Prophet|"
+msgid "Changepoint range"
+msgstr "Andel av historiken för brytpunkter"
+
+msgctxt "Prophet|"
+msgid "Laplace prior τ"
+msgstr "Laplaceprior τ"
+
+msgctxt "Prophet|"
+msgid "Estimation"
+msgstr "Skattning"
+
+msgctxt "Prophet|"
+msgid "Maximum a posteriori"
+msgstr "Maximum a posteriori"
+
+msgctxt "Prophet|"
+msgid "Markov chain Monte Carlo"
+msgstr "Markovkedje-Monte Carlo"
+
+msgctxt "Prophet|"
+msgid "Samples"
+msgstr "Iterationer per kedja"
+
+msgctxt "Prophet|"
+msgid "Uncertainty"
+msgstr "Osäkerhet"
+
+msgctxt "Prophet|"
+msgid "Prediction interval level"
+msgstr "Nivå för prediktionsintervall"
+
+msgctxt "Prophet|"
+msgid "Prediction interval samples"
+msgstr "Antal simuleringar för prediktionsintervall"
+
+msgctxt "Prophet|"
+msgid "Credible interval level"
+msgstr "Nivå för kredibilitetsintervall"
+
+msgctxt "Prophet|"
+msgid ""
+"Covariates                                                  Normal prior "
+"σ²                 Standardize                 Mode"
+msgstr ""
+"Kovariater                                                  Normalprior σ"
+"                 Standardisera                 Typ"
+
+msgctxt "Prophet|"
+msgid "Additive"
+msgstr "Additiv"
+
+msgctxt "Prophet|"
+msgid "Multiplicative"
+msgstr "Multiplikativ"
+
+msgctxt "Prophet|"
+msgid "Seasonalities"
+msgstr "Säsongskomponenter"
+
+msgctxt "Prophet|"
+msgid "Name"
+msgstr "Namn"
+
+msgctxt "Prophet|"
+msgid "Period"
+msgstr "Period"
+
+msgctxt "Prophet|"
+msgid "Unit"
+msgstr "Enhet"
+
+msgctxt "Prophet|"
+msgid "Normal prior σ²"
+msgstr "Normalprior σ"
+
+msgctxt "Prophet|"
+msgid "Fourier order"
+msgstr "Fourierordning"
+
+msgctxt "Prophet|"
+msgid "Mode"
+msgstr "Typ"
+
+msgctxt "Prophet|"
+msgid "Seconds"
+msgstr "Sekunder"
+
+msgctxt "Prophet|"
+msgid "Minutes"
+msgstr "Minuter"
+
+msgctxt "Prophet|"
+msgid "Hours"
+msgstr "Timmar"
+
+msgctxt "Prophet|"
+msgid "Days"
+msgstr "Dagar"
+
+msgctxt "Prophet|"
+msgid "Weeks"
+msgstr "Veckor"
+
+msgctxt "Prophet|"
+msgid "Years"
+msgstr "År"
+
+msgctxt "Prophet|"
+msgid "Prediction"
+msgstr "Prognos"
+
+msgctxt "Prophet|"
+msgid "Periodical"
+msgstr "Ange antal perioder"
+
+msgctxt "Prophet|"
+msgid "Number of periods"
+msgstr "Antal perioder"
+
+msgctxt "Prophet|"
+msgid "Nonperiodical"
+msgstr "Ange start- och sluttid"
+
+msgctxt "Prophet|"
+msgid "Save predictions"
+msgstr "Spara prognoser"
+
+msgctxt "Prophet|"
+msgid "Evaluation"
+msgstr "Utvärdering"
+
+msgctxt "Prophet|"
+msgid "Horizon"
+msgstr "Prognoshorisont"
+
+msgctxt "Prophet|"
+msgid "Period between cutoffs"
+msgstr "Tid mellan brytdatum"
+
+msgctxt "Prophet|"
+msgid "Initial training time"
+msgstr "Inledande träningstid"
+
+msgctxt "Prophet|"
+msgid "Performance metrics"
+msgstr "Prestandamått"
+
+msgctxt "Prophet|"
+msgid "Mean squared error (MSE)"
+msgstr "Medelkvadratfel (MSE)"
+
+msgctxt "Prophet|"
+msgid "Root mean squared error (RMSE)"
+msgstr "Rotmedelkvadratfel (RMSE)"
+
+msgctxt "Prophet|"
+msgid "Mean absolute percentage error (MAPE)"
+msgstr "Genomsnittligt absolut procentfel (MAPE)"
+
+msgctxt "Prophet|"
+msgid "Changepoint table"
+msgstr "Tabell över brytpunkter"
+
+msgctxt "Prophet|"
+msgid "Plots"
+msgstr "Diagram"
+
+msgctxt "Prophet|"
+msgid "Forecast Plots"
+msgstr "Prognosdiagram"
+
+msgctxt "Prophet|"
+msgid "Overall"
+msgstr "Övergripande"
+
+msgctxt "Prophet|"
+msgid "Show data points"
+msgstr "Visa datapunkter"
+
+msgctxt "Prophet|"
+msgid "Show carrying capacity"
+msgstr "Visa övre mättnadsgräns"
+
+msgctxt "Prophet|"
+msgid "Show changepoints"
+msgstr "Visa brytpunkter"
+
+msgctxt "Prophet|"
+msgid "Show saturating minimum"
+msgstr "Visa nedre mättnadsgräns"
+
+msgctxt "Prophet|"
+msgid "Trend"
+msgstr "Trend"
+
+msgctxt "Prophet|"
+msgid "Seasonality Plots"
+msgstr "Diagram över säsongskomponenter"
+
+msgctxt "Prophet|"
+msgid "Covariate Plots"
+msgstr "Kovariatdiagram"
+
+msgctxt "Prophet|"
+msgid "Performance Plots"
+msgstr "Prestandadiagram"
+
+msgctxt "Prophet|"
+msgid "Parameter Plots"
+msgstr "Parameterdiagram"
+
+msgctxt "Prophet|"
+msgid "Changepoint plot"
+msgstr "Brytpunktsdiagram"
+
+msgctxt "Prophet|"
+msgid "Posterior distributions"
+msgstr "Posteriorfördelningar"
+
+msgctxt "Prophet|"
+msgid "Carrying capacity"
+msgstr "Övre mättnadsgräns"
+
+msgctxt "Prophet|"
+msgid "Saturating minimum"
+msgstr "Nedre mättnadsgräns"
+
+msgctxt "Prophet|"
+msgid "Cross validation (simulated historical forecasts)"
+msgstr "Korsvalidering (simulerade historiska prognoser)"
+
+msgctxt "DataLibrary|"
+msgid "JASP Webpage Visits"
+msgstr "Besök på JASP:s webbplats"
+
+msgctxt "DataLibrary|"
+msgid ""
+"Number of visits to the JASP website from January to October 2020.<br><br> "
+"<i>Data set collected by the JASP team.</i>"
+msgstr ""
+"Antal besök på JASP:s webbplats från januari till oktober 2020.<br><br> <i>"
+"Datamängden samlades in av JASP-teamet.</i>"
