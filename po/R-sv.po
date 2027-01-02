@@ -1,201 +1,255 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspProphet 0.96.3\n"
 "POT-Creation-Date: 2026-04-25 04:44\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-31 17:35+0000\n"
+"Last-Translator: Daniel Nylander\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspprophet-r/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "'Time' must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)"
-msgstr ""
+msgstr "”Tid” måste ha ett datumliknande format (t.ex. yyyy-mm-dd hh:mm:ss)"
 
-msgid "'Start' for nonperiodical prediction must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)"
+msgid ""
+"'Start' for nonperiodical prediction must be in a date-like format (e.g., "
+"yyyy-mm-dd hh:mm:ss)"
 msgstr ""
+"”Start” för en prognos med start- och sluttid måste ha ett datumliknande "
+"format (t.ex. yyyy-mm-dd hh:mm:ss)"
 
-msgid "'End' for nonperiodical prediction must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)"
+msgid ""
+"'End' for nonperiodical prediction must be in a date-like format (e.g., "
+"yyyy-mm-dd hh:mm:ss)"
 msgstr ""
+"”Slut” för en prognos med start- och sluttid måste ha ett datumliknande "
+"format (t.ex. yyyy-mm-dd hh:mm:ss)"
 
 msgid "'Changepoints' must be a logical variable (e.g., 0/1)"
-msgstr ""
+msgstr "”Brytpunkter” måste vara en logisk variabel (t.ex. 0/1)"
 
 msgid "'Include in Training' must be a logical variable (e.g., 0/1)"
-msgstr ""
+msgstr "”Ta med vid träning” måste vara en logisk variabel (t.ex. 0/1)"
 
 msgid "'Carrying Capacity' must always be larger than 'Saturating Minimum'"
 msgstr ""
+"”Övre mättnadsgräns” måste alltid vara större än ”Nedre mättnadsgräns”"
 
-msgid "'Carrying Capacity' must always be larger than 'Constant saturating minimum'"
+msgid ""
+"'Carrying Capacity' must always be larger than 'Constant saturating minimum'"
 msgstr ""
+"”Övre mättnadsgräns” måste alltid vara större än ”Konstant nedre "
+"mättnadsgräns”"
 
-msgid "'Constant carrying capacity' must always be larger than 'Saturating Minimum'"
+msgid ""
+"'Constant carrying capacity' must always be larger than 'Saturating Minimum'"
 msgstr ""
+"”Konstant övre mättnadsgräns” måste alltid vara större än ”Nedre "
+"mättnadsgräns”"
 
-msgid "'Constant carrying capacity' must always be larger than 'Constant saturating minimum'"
+msgid ""
+"'Constant carrying capacity' must always be larger than 'Constant saturating"
+" minimum'"
 msgstr ""
+"”Konstant övre mättnadsgräns” måste alltid vara större än ”Konstant nedre "
+"mättnadsgräns”"
 
-msgid "Seasonality names must only contain letters, number, dots, or underscores and must start with letters or dots that are not followed by a number"
+msgid ""
+"Seasonality names must only contain letters, number, dots, or underscores "
+"and must start with letters or dots that are not followed by a number"
 msgstr ""
+"Namn på säsongskomponenter får endast innehålla bokstäver, siffror, punkter "
+"eller understreck och måste börja med en bokstav eller en punkt som inte "
+"följs av en siffra"
 
-msgid "When 'Carrying Capacity' is used in the model, predictions cannot be carried out unless 'Carrying Capacity' is also supplied for the predicted period."
+msgid ""
+"When 'Carrying Capacity' is used in the model, predictions cannot be carried"
+" out unless 'Carrying Capacity' is also supplied for the predicted period."
 msgstr ""
+"När ”Övre mättnadsgräns” används i modellen kan prognoser endast beräknas om"
+" ”Övre mättnadsgräns” även anges för prognosperioden."
 
-msgid "When 'Covariates' are used in the model, predictions cannot be carried out unless the covariates are also observed for the predicted period."
+msgid ""
+"When 'Covariates' are used in the model, predictions cannot be carried out "
+"unless the covariates are also observed for the predicted period."
 msgstr ""
+"När ”Kovariater” används i modellen kan prognoser endast beräknas om "
+"kovariaterna även har observerats för prognosperioden."
 
-msgid "Prophet failed to compute any results. It is possible that the analysis even failed to compute the initial log-likelihood. Check whether the model specification is plausible. Internal error message from 'prophet': %s."
+msgid ""
+"Prophet failed to compute any results. It is possible that the analysis even"
+" failed to compute the initial log-likelihood. Check whether the model "
+"specification is plausible. Internal error message from 'prophet': %s."
 msgstr ""
+"Prophet kunde inte beräkna några resultat. Analysen kan ha misslyckats redan"
+" vid beräkningen av den inledande log-likelihooden. Kontrollera att "
+"modellspecifikationen är rimlig. Internt felmeddelande från ”prophet”: %s."
 
 msgid "Growth rate (k)"
-msgstr ""
+msgstr "Tillväxttakt (k)"
 
 msgid "Offset (m)"
-msgstr ""
+msgstr "Förskjutning (m)"
 
 msgid "Residual variance (σ²)"
-msgstr ""
+msgstr "Residualstandardavvikelse (σ)"
 
 msgid "Posterior Summary Table"
-msgstr ""
+msgstr "Sammanfattning av posteriorfördelningen"
 
 msgid "%s%% CI"
-msgstr ""
+msgstr "%s %% intervall"
 
 msgid "Parameter"
-msgstr ""
+msgstr "Parameter"
 
 msgid "Mean"
-msgstr ""
+msgstr "Medelvärde"
 
 msgid "SD"
-msgstr ""
+msgstr "Standardavvikelse"
 
 msgid "Lower"
-msgstr ""
+msgstr "Nedre"
 
 msgid "Upper"
-msgstr ""
+msgstr "Övre"
 
 msgid "R-hat"
-msgstr ""
+msgstr "R-hat"
 
 msgid "ESS (bulk)"
-msgstr ""
+msgstr "ESS (fördelningens centrala del)"
 
 msgid "ESS (tail)"
-msgstr ""
+msgstr "ESS (fördelningens svansar)"
 
-msgid "Prophet might need a long time to compute the results. You can try it first with fewer MCMC samples to see if it works and if you specified the model correctly (e.g., set 'Samples = 10' in the 'Model' section)."
+msgid ""
+"Prophet might need a long time to compute the results. You can try it first "
+"with fewer MCMC samples to see if it works and if you specified the model "
+"correctly (e.g., set 'Samples = 10' in the 'Model' section)."
 msgstr ""
+"Det kan ta lång tid för Prophet att beräkna resultaten. Prova först med "
+"färre MCMC-iterationer för att se om det fungerar och om modellen har "
+"angetts korrekt (t.ex. genom att ange ”Iterationer per kedja = 10” i "
+"avsnittet ”Modell”)."
 
 msgid "Residual variance (sigma)"
-msgstr ""
+msgstr "Residualstandardavvikelse (sigma)"
 
 msgid "Changepoint Estimates Table"
-msgstr ""
+msgstr "Skattningar av brytpunkter"
 
 msgid "Changepoint Posterior Summary Table"
-msgstr ""
+msgstr "Sammanfattning av brytpunkternas posteriorfördelningar"
 
 msgid "Changepoint"
-msgstr ""
+msgstr "Brytpunkt"
 
 msgid "Change in growth rate (δ)"
-msgstr ""
+msgstr "Förändring i tillväxttakt (δ)"
 
 msgid "Simulated Historical Forecasts Table"
-msgstr ""
+msgstr "Simulerade historiska prognoser"
 
 msgid "Horizon"
-msgstr ""
+msgstr "Prognoshorisont"
 
 msgid "MSE"
-msgstr ""
+msgstr "MSE"
 
 msgid "RMSE"
-msgstr ""
+msgstr "RMSE"
 
 msgid "MAPE"
-msgstr ""
+msgstr "MAPE"
 
 msgid "'Start' must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)"
-msgstr ""
+msgstr "”Start” måste ha ett datumliknande format (t.ex. yyyy-mm-dd hh:mm:ss)"
 
 msgid "'End' must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)"
-msgstr ""
+msgstr "”Slut” måste ha ett datumliknande format (t.ex. yyyy-mm-dd hh:mm:ss)"
 
 msgid "Forecast Plots"
-msgstr ""
+msgstr "Prognosdiagram"
 
 msgid "Cannot draw forecast plots; no forecasts computed."
-msgstr ""
+msgstr "Det går inte att rita prognosdiagram. Inga prognoser har beräknats."
 
 msgid "Overall"
-msgstr ""
+msgstr "Övergripande"
 
 msgid "Trend"
-msgstr ""
+msgstr "Trend"
 
 msgid "Seasonality Plots"
-msgstr ""
+msgstr "Diagram över säsongskomponenter"
 
 msgid "Time (min:sec)"
-msgstr ""
+msgstr "Tid (min:sek)"
 
 msgid "Time (hour:min)"
-msgstr ""
+msgstr "Tid (tim:min)"
 
 msgid "Time (hour)"
-msgstr ""
+msgstr "Tid (timme)"
 
 msgid "Weekday"
-msgstr ""
+msgstr "Veckodag"
 
 msgid "Time (day)"
-msgstr ""
+msgstr "Tid (dag)"
 
 msgid "Time (month-day)"
-msgstr ""
+msgstr "Tid (månad-dag)"
 
 msgid "Time (month)"
-msgstr ""
+msgstr "Tid (månad)"
 
 msgid "Time (year)"
-msgstr ""
+msgstr "Tid (år)"
 
-msgid "Please enter valid 'Start' and 'End' arguments for nonperiodical prediction (e.g., yyyy-mm-dd hh:mm:ss)"
+msgid ""
+"Please enter valid 'Start' and 'End' arguments for nonperiodical prediction "
+"(e.g., yyyy-mm-dd hh:mm:ss)"
 msgstr ""
+"Ange giltiga värden för ”Start” och ”Slut” för en prognos med start- och "
+"sluttid (t.ex. yyyy-mm-dd hh:mm:ss)"
 
 msgid "Covariate Plots"
-msgstr ""
+msgstr "Kovariatdiagram"
 
 msgid "Performance Plots"
-msgstr ""
+msgstr "Prestandadiagram"
 
 msgid "Parameter Plots"
-msgstr ""
+msgstr "Parameterdiagram"
 
 msgid "Changepoint Plot"
-msgstr ""
+msgstr "Brytpunktsdiagram"
 
 msgid "Change in growth rate"
-msgstr ""
+msgstr "Förändring i tillväxttakt"
 
 msgid "Posterior Distributions"
-msgstr ""
+msgstr "Posteriorfördelningar"
 
 msgid "Growth rate"
-msgstr ""
+msgstr "Tillväxttakt"
 
 msgid "Offset"
-msgstr ""
+msgstr "Förskjutning"
 
 msgid "Residual variance"
-msgstr ""
+msgstr "Residualstandardavvikelse"
 
 msgid "Density"
-msgstr ""
+msgstr "Täthet"
+
+#: R/prophet.R:500
+msgid "Parameter Estimates Table"
+msgstr "Parameterskattningar"
