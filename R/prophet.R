@@ -496,7 +496,7 @@ ProphetInternal <- function(jaspResults, dataset = NULL, options) {
   prophetModelResults <- jaspResults[["prophetResults"]][["object"]][["prophetModelResults"]]
 
   if (options$estimation == "map") {
-    prophetTable <- createJaspTable(title = "Parameter Estimates Table")
+    prophetTable <- createJaspTable(title = gettext("Parameter Estimates Table"))
     prophetTable$dependOn(c("ciLevel"))
     prophetTable$position <- 1
 
