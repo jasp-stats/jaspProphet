@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspProphet 0.96.3\n"
 "POT-Creation-Date: 2026-04-25 04:44\n"
-"PO-Revision-Date: 2027-01-02 09:09+0000\n"
+"PO-Revision-Date: 2027-01-02 09:15+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspprophet-"
@@ -144,7 +144,7 @@ msgid "MSE"
 msgstr "MSE"
 
 msgid "RMSE"
-msgstr ""
+msgstr "RMSE"
 
 msgid "MAPE"
 msgstr "MAPE"
@@ -156,19 +156,19 @@ msgid "'End' must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)"
 msgstr "”Slut” måste ha ett datumliknande format (t.ex. yyyy-mm-dd hh:mm:ss)"
 
 msgid "Forecast Plots"
-msgstr ""
+msgstr "Prognosdiagram"
 
 msgid "Cannot draw forecast plots; no forecasts computed."
 msgstr "Det går inte att rita prognosdiagram. Inga prognoser har beräknats."
 
 msgid "Overall"
-msgstr ""
+msgstr "Övergripande"
 
 msgid "Trend"
 msgstr "Trend"
 
 msgid "Seasonality Plots"
-msgstr ""
+msgstr "Diagram över säsongskomponenter"
 
 msgid "Time (min:sec)"
 msgstr "Tid (min:sek)"
@@ -200,13 +200,13 @@ msgstr ""
 "sluttid (t.ex. yyyy-mm-dd hh:mm:ss)"
 
 msgid "Covariate Plots"
-msgstr ""
+msgstr "Kovariatdiagram"
 
 msgid "Performance Plots"
 msgstr ""
 
 msgid "Parameter Plots"
-msgstr ""
+msgstr "Parameterdiagram"
 
 msgid "Changepoint Plot"
 msgstr "Brytpunktsdiagram"
@@ -227,4 +227,4 @@ msgid "Residual variance"
 msgstr "Residualstandardavvikelse"
 
 msgid "Density"
-msgstr ""
+msgstr "Täthet"
